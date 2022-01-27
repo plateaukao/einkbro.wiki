@@ -1,11 +1,14 @@
-### Overview
-#### 1. Why it's created
+User Manual of EinkBro App | [[EinkBro 使用說明手冊 中文版|manual_chinese]]
 
-### Features
-#### 1. Basic UI explanation
-#### 2. Action Menu
-#### 3. Toolbar actions and customization
-#### 4. Settings
+### Overview
+#### 1. [[Why it's created|why_created]]
+#### 2. [[Main features|main_features]]
+
+### UI description
+#### 1. [[Basic UI explanation]]
+#### 2. [[Action Menu]]
+#### 3. [[Toolbar actions and customization]]
+#### 4. [[Settings]]
 
 
 
