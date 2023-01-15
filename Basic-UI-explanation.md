@@ -105,6 +105,8 @@ From left to right, the explanation is as follows:
 
 * **Translate**
 
+  Translate current web page into different languages. Default mechanism is Google Translate. This can be changed if `Translate` button is added to toolbar.
+
 * **Vertical**
 
   Show web content in vertical mode. It's useful for Chinese, Japanese, Korean content.
@@ -115,8 +117,40 @@ From left to right, the explanation is as follows:
 
 * **Touch setting**
 
-  
   <img src=https://user-images.githubusercontent.com/4084738/212548996-68e56706-e9b8-4ff3-91ba-cf9f4f0a1cbd.png width=250 />
 
+## 3rd Row
 
+![image](https://user-images.githubusercontent.com/4084738/212549158-b116e0f6-9c50-49bf-be1a-377f689e48ba.png)
 
+* **Shorcut on home**
+
+  Add a shortcut of current url to home
+
+* **Receive data
+
+  On another device, if EinkBro is also installed, you could click on `Send link`; and on this device, after clicking on `Receive data`, you could receive the link right away. Integration with Shakira App (content transfer tool): If Shakira app is installed on Mac, or iPhone, you could receive data from these devices too. (ps. should be under the same WiFi network)
+
+* **Send link**
+
+  Send current url to other devices that installed Shakira app or EinkBro app.
+
+* **Open link with..**
+
+  Useful when you want to open current url in other apps, e.g., Youtube link, Google Map, etc.
+
+* **Copy link**
+
+  Copy link.
+
+* **Share link**
+  
+  Share link.
+
+## 4th Row
+
+![image](https://user-images.githubusercontent.com/4084738/212549172-59a06e0c-50a7-4487-bc49-39f6cac8abb7.png)
+
+## 5th Row
+
+![image](https://user-images.githubusercontent.com/4084738/212549187-5a7db5cc-e5ad-4148-bcb8-c2f0b8c06250.png)
