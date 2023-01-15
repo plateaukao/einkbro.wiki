@@ -58,7 +58,7 @@ From left to right, the explanation is as follows:
 # Function Menu
 ![image](https://user-images.githubusercontent.com/4084738/212547308-012a2a90-2b0c-4a16-8466-a0b0c4097c42.png)
 
-## First Row
+## 1st Row
 ![image](https://user-images.githubusercontent.com/4084738/212547345-d3f0bac8-7ecf-403e-87a5-f288d7465444.png)
 
 * **Read Content**
@@ -83,7 +83,7 @@ From left to right, the explanation is as follows:
 
   Leave EinkBro App.
 
-## Second Row
+## 2nd Row
 
 ![image](https://user-images.githubusercontent.com/4084738/212547940-6ea2133d-0c23-47ea-82b0-fea83b56bfc6.png)
 
@@ -151,6 +151,52 @@ From left to right, the explanation is as follows:
 
 ![image](https://user-images.githubusercontent.com/4084738/212549172-59a06e0c-50a7-4487-bc49-39f6cac8abb7.png)
 
+* **Save as home**
+
+  Save current url as home page.
+
+* **Save as bookmark**
+
+  Save current url as bookmark.
+
+* **Open epub**
+
+  If you saved web article as epub before, you could see it listed here. You can open it directly in EinkBro App.
+
+* **Save epub**
+
+  If the web content could be read as Reader Mode, it could be saved as epub file. Epub is an ebook file format that's very suitable for electronic books. You can save different web content to the same epub. They will be arranged as different chapters.
+
+* **Save as PDF**
+
+  Save web content as PDF file. This feature may not always work. It depends on whether the phone/tablet manufacturer includes the PDF printing module or not.
+
 ## 5th Row
 
 ![image](https://user-images.githubusercontent.com/4084738/212549187-5a7db5cc-e5ad-4148-bcb8-c2f0b8c06250.png)
+
+* **Open downloads**
+
+  Open system Downloads file directory.
+
+* **Search on site**
+
+  Search content on this web page.
+
+* **White background**
+
+  Some websites are with black background by default. It's hard to read on this kind of website on Eink devices. You can turn on white background feature, to see if it helps in this scenario.
+
+* **Bold font**
+
+  Make font thicker. Sometimes this helps readability on some websites.
+
+* **Font Size**
+
+  Change font size, and change font style. If you have font files on storage, you could also choose `Custom font`, and use `Edit Custom Font` to choose the font you have.
+
+  <img src=https://user-images.githubusercontent.com/4084738/212550023-3360b141-45d3-41b6-afe6-5c7ea44b5d4e.png width=200 />
+
+* **Settings**
+
+  Display Settings screen. The Settings screen will be explained in other sections.
