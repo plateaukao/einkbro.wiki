@@ -31,7 +31,7 @@
 
 * **Toolbar setting**
 
-  There are many other actions available. If you find them useful for you, you can add them to toolbar for quicker access. Please see [Toolbar] for more details.
+  There are many other actions available. If you find them useful for you, you can add them to toolbar for quicker access. Please see [Toolbar](https://github.com/plateaukao/einkbro/wiki/Toolbar-actions-and-customization) for more details.
 
 * **Split screen**
 
