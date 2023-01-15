@@ -1,5 +1,3 @@
-# Action Menu
-
 ![image](https://user-images.githubusercontent.com/4084738/212547308-012a2a90-2b0c-4a16-8466-a0b0c4097c42.png)
 
 ## 1st Row
