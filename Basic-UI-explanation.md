@@ -1,4 +1,4 @@
-## Main Screen
+# Main Screen
 <img src=https://user-images.githubusercontent.com/4084738/212545495-ed43f706-3bc3-4a3d-a1ce-5e7ca5e5e552.png width=400 />
 
 ## 1: Content Area
@@ -7,7 +7,7 @@ It's the web content part. There's no traditional address bar on top of the App.
 ## 2: Toolbar
 From left to right, the explanation is as follows:
 
-* **Web Title**
+* **Web Title/Address bar**
 
   When web is loaded, the title will be displayed here. Click on this area if you want to input url or search keywords in search engine. (The default search engine is Google. You can change it in Settings)
 
@@ -43,7 +43,8 @@ From left to right, the explanation is as follows:
 
 * **Touch to Scroll by Pagination**
 
-  The most important feature of EinkBro: by touching areas on screen, it will scroll the content page by page. Touch on right side, it will go page down; touch on left side, it will go page up. If you want to change the position of the touch area, you could long click on the button.
+  The most important feature of EinkBro: by touching areas on screen, it will scroll the content page by page. Touch on right side, it will go page down; touch on left side, it will go page up. This button toggles the feature.
+  >**Long Click**: change the position of the touch area; or configure other settings related to touch scroll feature: show touch area border; switch touch scroll direction.
 
 * **Reader Mode**
 
@@ -52,4 +53,70 @@ From left to right, the explanation is as follows:
 * **Function Menu**
 
   More features are available here. It will be explained in next secion.
+
+
+# Function Menu
+![image](https://user-images.githubusercontent.com/4084738/212547308-012a2a90-2b0c-4a16-8466-a0b0c4097c42.png)
+
+## First Row
+![image](https://user-images.githubusercontent.com/4084738/212547345-d3f0bac8-7ecf-403e-87a5-f288d7465444.png)
+
+* **Read Content**
+
+  Read the web content. Sometimes, you don't have time to read all the texts. You could click on this button to ask EinkBro read the content for you.
+
+* **Quick Toggle**
+  
+  A quick popup to allow you toggle following features: `Incognito Mode`, `AdBlock`, `Javascript`, `Cookie`, `History recording`, `Location information`, `Use Volume key as page up/down control`, `Background Playing media`, `Desktop mode`.
+  
+  <img src=https://user-images.githubusercontent.com/4084738/212547511-9626b82f-8559-4e6b-a4d5-0668e16ddada.png width=200 />
+
+* **Open Home**
+
+  Open Homepage (Default is Google Search page. You could change it by clicking on `Save as home` button while you are in other website. Or, you could modify it in Settings too.
+
+* **Close Tab**
+  
+  Close current web tab. If it's the last tab, EinkBro app will close itself.
+
+* **Quit**
+
+  Leave EinkBro App.
+
+## Second Row
+
+![image](https://user-images.githubusercontent.com/4084738/212547940-6ea2133d-0c23-47ea-82b0-fea83b56bfc6.png)
+
+* **Toolbar setting**
+
+  There are many other actions available. If you find them useful for you, you can add them to toolbar for quicker access. Please see [Toolbar] for more details.
+
+* **Split screen**
+
+  If you want to open a new Web content, but don't want to close existing one, you can try `split screen` feature. This feature is particularly useful when you are reading news websites, and want to browse all the articles without leaving the news list. This feature is also available when long clicking on url links too.
+
+  <img src=https://user-images.githubusercontent.com/4084738/212548372-9ca5643e-2379-428e-a1cc-c20cf9061c2a.png width=50 />
+
+  In the split screen, there's a new toolbar. From top to bottom, `orientation`, `dual screen link`, `scroll sync`, `font size increase`, `font size decrease`, `close split screen`. 
+
+    - `orientation`: by default, the split mode is in vertical mode. You can click on this button to switch to horizontal mode. Long click on the button could flip two screens.
+    - `dual screen link`. When this button is toggled, clicking links on main screen, the content will be displayed in second screen.
+    - `scroll sync`: This feature is useful for translation mode. When it's toggled, scrolling on main screen, other screen will be automatically scrolled too.
+
+* **Translate**
+
+* **Vertical**
+
+  Show web content in vertical mode. It's useful for Chinese, Japanese, Korean content.
+
+* **Reader mode**
+
+  Already explained in basic toolbar section: a quick way to focus on reading main web content part.
+
+* **Touch setting**
+
+  
+  <img src=https://user-images.githubusercontent.com/4084738/212548996-68e56706-e9b8-4ff3-91ba-cf9f4f0a1cbd.png width=250 />
+
+
 
