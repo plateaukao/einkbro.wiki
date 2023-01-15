@@ -50,6 +50,6 @@ From left to right, the explanation is as follows:
 
   A quick way to get you immersed in the main web content, by removing other distracting web components.
 
-* **[Action Menu](https://github.com/plateaukao/einkbro/wiki/Basic-UI-explanation)**
+* **[Action Menu](https://github.com/plateaukao/einkbro/wiki/Action-Menu)**
 
-  More features are available here. It will be explained in [next section](https://github.com/plateaukao/einkbro/wiki/Basic-UI-explanation).
+  More features are available here. It will be explained in [next section](https://github.com/plateaukao/einkbro/wiki/Action-Menu).
